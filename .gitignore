@@ -1,0 +1,28 @@
+# Build outputs
+build/
+build-test/
+firmware/build/
+firmware/build-test/
+tests/build/
+*.o
+*.d
+*.elf
+*.hex
+*.bin
+*.map
+*.lst
+
+# IDE / editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS artifacts
+.DS_Store
+Thumbs.db
+*.tmp
+
+# Environment
+.env*
